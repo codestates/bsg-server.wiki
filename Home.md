@@ -23,8 +23,7 @@ ___
 [![](https://img.shields.io/badge/GitHub-wnstjr0317-blue?logo=Github&logoColor=white&style=for-the-badge&link=https://github.com/wnstjr0317)](https://github.com/wnstjr0317) [![](https://img.shields.io/badge/GitHub-yuJaeWoo-blue?logo=Github&logoColor=white&style=for-the-badge&link=https://github.com/yuJaeWoo)](https://github.com/yuJaeWoo) [![](https://img.shields.io/badge/GitHub-ning1315-Green?logo=Github&logoColor=white&style=for-the-badge&link=https://github.com/ning1315)](https://github.com/ning1315) [![](https://img.shields.io/badge/GitHub-Yongho5580-Green?logo=Github&logoColor=white&style=for-the-badge&link=https://github.com/Yongho5580)](https://github.com/Yongho5580)
 ___
 ## Stack Diagram<br>
-![](https://images.velog.io/images/pp8960/post/27b8e33d-3b06-4a88-9bde-baebf23ef760/stack%20(1).png)
-
+![](https://ifh.cc/g/cRzwxu.jpg)
 # **"죽음은 바람과 같지. 늘 내 곁에 있으니."** - 야스오 -
 
 **감사합니다.** 😄 
